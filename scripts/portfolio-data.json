@@ -1,0 +1,69 @@
+{
+  "projects": [
+    {
+      "title": "CareDupe",
+      "description": "A software application concept designed to help users find alternative personal care products based on ingredients, characteristics, and user preferences.",
+      "projectRole": "I participated in the requirements analysis, system design, UML modeling, and development planning of the application.",
+      "outcome": "The project produced a detailed software design that demonstrates how personalized product recommendations can be incorporated into a personal care platform.",
+      "image": "/images/caredupe.png",
+      "tags": "Software Design, UML, AI",
+      "firstname": "Rostom",
+      "lastname": "Lamadrid III",
+      "email": "rlamadri@my.centennialcollege.ca"
+    },
+    {
+      "title": "Luna Korean Restaurant",
+      "description": "A restaurant website created to provide customers with information about the restaurant, menu, gallery, events, and other services.",
+      "projectRole": "I designed and developed multiple pages using HTML, CSS, and JavaScript and implemented interactive web features.",
+      "outcome": "The project resulted in a multi-page restaurant website demonstrating front-end development and responsive web design concepts.",
+      "image": "/images/luna-restaurant.png",
+      "tags": "HTML, CSS, JavaScript",
+      "firstname": "Rostom",
+      "lastname": "Lamadrid III",
+      "email": "rlamadri@my.centennialcollege.ca"
+    },
+    {
+      "title": "Food Order Data Dashboard",
+      "description": "A data visualization dashboard created using food order data from a CSV dataset.",
+      "projectRole": "I processed and normalized the dataset using JavaScript and created visualizations to examine relationships between different variables.",
+      "outcome": "The dashboard displayed data using interactive charts and applied linear regression to analyze relationships within the dataset.",
+      "image": "/images/data-dashboard.png",
+      "tags": "JavaScript, Chart.js, CSV, Linear Regression",
+      "firstname": "Rostom",
+      "lastname": "Lamadrid III",
+      "email": "rlamadri@my.centennialcollege.ca"
+    }
+  ],
+  "educations": [
+    {
+      "title": "Artificial Intelligence - Software Engineering",
+      "school": "Centennial College",
+      "description": "Currently studying Artificial Intelligence - Software Engineering and developing skills in programming, software development, artificial intelligence, web development, databases, and software design.",
+      "displayYear": "Present",
+      "tags": "Software Engineering, Artificial Intelligence, Web Development, Database Systems",
+      "firstname": "Rostom",
+      "lastname": "Lamadrid III",
+      "email": "rlamadri@my.centennialcollege.ca"
+    },
+    {
+      "title": "Motive Power",
+      "school": "Centennial College",
+      "description": "Completed studies in the Motive Power program at Centennial College, developing technical knowledge, practical skills, and problem-solving abilities in automotive technology.",
+      "displayYear": "2023",
+      "tags": "Automotive Technology, Technical Skills, Problem Solving",
+      "firstname": "Rostom",
+      "lastname": "Lamadrid III",
+      "email": "rlamadri@my.centennialcollege.ca"
+    },
+    {
+      "title": "Bachelor of Science in Aviation - Major in Flying",
+      "school": "Airlink International Aviation School",
+      "description": "Completed 40 units of undergraduate studies in aviation, gaining foundational knowledge in civil aviation, aviation law, and applied physics.",
+      "displayYear": "2020 - 2021",
+      "tags": "Civil Aviation, Aviation Law, Applied Physics",
+      "firstname": "Rostom",
+      "lastname": "Lamadrid III",
+      "email": "rlamadri@my.centennialcollege.ca"
+    }
+  ]
+}

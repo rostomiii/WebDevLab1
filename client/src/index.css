@@ -1,0 +1,1181 @@
+/* =========================================================
+   PERSONAL PORTFOLIO - MAIN STYLESHEET
+   Author: Rostom Lamadrid III
+
+   This stylesheet contains the main visual design for the
+   portfolio website, including the navigation bar and the
+   Home, About, Projects, Education, Services, and Contact
+   pages.
+   ========================================================= */
+
+
+/* =========================================================
+   1. GLOBAL THEME
+   Reusable colors and fonts are stored as variables so the
+   website maintains a consistent visual style.
+   ========================================================= */
+
+:root {
+    /* Main backgrounds */
+    --bg-primary: #12141a;
+    --bg-secondary: #1f2937;
+    --bg-card: #ffffff;
+
+    /* Text used on dark backgrounds */
+    --text-primary: #f9fafb;
+    --text-secondary: #cbd5e1;
+
+    /* Text used on light backgrounds */
+    --text-dark: #111827;
+    --text-card: #4b5563;
+    --text-muted: #6b7280;
+
+    /* Main accent colors */
+    --accent: #4f6bea;
+    --accent-hover: #3f5bd5;
+    --accent-light: #60a5fa;
+
+    /* Form, border, and tag colors */
+    --border: #d1d5db;
+    --tag-bg: #e5e7eb;
+
+    /* Consistent font used throughout the website */
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* =========================================================
+   2. GLOBAL STYLES
+   These rules provide consistent spacing, typography, and
+   background colors throughout the entire portfolio.
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background-color: var(--bg-primary);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    min-width: 320px;
+    min-height: 100vh;
+
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+
+    background-color: var(--bg-primary);
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    margin-top: 0;
+    color: var(--text-secondary);
+}
+
+a {
+    font-family: inherit;
+}
+
+/* Small blue label displayed above page headings */
+.section-label {
+    color: var(--accent);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   3. NAVIGATION BAR
+   The navigation bar appears at the top of every page.
+   ========================================================= */
+
+.navbar {
+    width: 100%;
+    background-color: var(--bg-secondary);
+    padding: 15px 0;
+}
+
+.navbar-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Custom RL portfolio logo */
+.logo {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--accent);
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+
+    border-radius: 8px;
+}
+
+/* Main navigation links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-light);
+}
+
+
+/* =========================================================
+   4. HOME PAGE
+   Contains the introduction, portfolio buttons, and mission
+   statement.
+   ========================================================= */
+
+.home {
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+}
+
+/* Main introduction section */
+.hero {
+    min-height: 70vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 10%;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 800px;
+
+    text-align: center;
+}
+
+.hero-intro {
+    margin-bottom: 10px;
+
+    color: var(--text-secondary);
+    font-size: 20px;
+}
+
+.hero h1 {
+    margin: 0;
+
+    color: var(--text-primary);
+    font-size: 52px;
+}
+
+.hero h2 {
+    margin: 15px 0;
+
+    color: var(--text-primary);
+    font-size: 24px;
+}
+
+.hero-description {
+    margin: 25px 0;
+
+    color: var(--text-secondary);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Home page navigation buttons */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 12px 24px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.primary-button {
+    background-color: var(--accent);
+    color: white;
+}
+
+.primary-button:hover {
+    background-color: var(--accent-hover);
+}
+
+.secondary-button {
+    border: 2px solid var(--accent);
+
+    color: var(--accent);
+    background-color: transparent;
+}
+
+.secondary-button:hover {
+    background-color: var(--accent);
+    color: white;
+}
+
+
+/* Mission statement displayed below the hero section */
+.mission {
+    padding: 60px 10%;
+
+    background-color: var(--bg-secondary);
+    text-align: center;
+}
+
+.mission h2 {
+    margin-bottom: 20px;
+
+    color: var(--text-primary);
+    font-size: 32px;
+}
+
+.mission p {
+    max-width: 700px;
+    margin: 0 auto;
+
+    color: var(--text-secondary);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   5. ABOUT PAGE
+   Displays the professional profile image, introduction,
+   and resume button.
+   ========================================================= */
+
+.about-page {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 10%;
+}
+
+.about-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Professional profile image */
+.profile-image {
+    flex-shrink: 0;
+
+    width: 300px;
+    height: 350px;
+
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center top;
+}
+
+.about-content {
+    max-width: 650px;
+}
+
+.about-content h1 {
+    margin: 10px 0;
+
+    color: var(--text-primary);
+    font-size: 42px;
+}
+
+.about-content h2 {
+    margin-bottom: 25px;
+
+    color: var(--text-primary);
+    font-size: 20px;
+}
+
+.about-content p {
+    color: var(--text-secondary);
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Link to the PDF resume */
+.resume-button {
+    display: inline-block;
+
+    margin-top: 20px;
+    padding: 12px 24px;
+
+    background-color: var(--accent);
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 6px;
+
+    transition: background-color 0.2s ease;
+}
+
+.resume-button:hover {
+    background-color: var(--accent-hover);
+}
+
+
+/* =========================================================
+   6. PROJECTS PAGE
+   Uses a three-column card layout to display portfolio
+   projects and the technologies used in each project.
+   ========================================================= */
+
+.projects-page {
+    min-height: 100vh;
+    padding: 60px 10%;
+}
+
+.projects-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+.projects-header h1 {
+    margin: 10px 0;
+
+    color: var(--text-primary);
+    font-size: 42px;
+}
+
+.projects-header p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.projects-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Individual project card */
+.project-card {
+    background-color: var(--bg-card);
+    color: var(--text-card);
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Project screenshots */
+.project-card img {
+    width: 100%;
+    height: 220px;
+
+    display: block;
+
+    background-color: #f3f4f6;
+
+    object-fit: contain;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-content h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+
+    color: var(--text-dark);
+    font-size: 24px;
+}
+
+.project-content p {
+    color: var(--text-card);
+    line-height: 1.6;
+}
+
+.project-content strong {
+    color: var(--text-dark);
+}
+
+/* Technology tags displayed on project cards */
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: 20px;
+}
+
+.project-technologies span {
+    padding: 6px 10px;
+
+    background-color: var(--tag-bg);
+    color: var(--text-dark);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   7. EDUCATION PAGE
+   White education cards use dark text to provide strong
+   contrast and improve readability.
+   ========================================================= */
+
+.education-page {
+    min-height: 100vh;
+    padding: 60px 10%;
+}
+
+.education-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+.education-header h1 {
+    margin: 10px 0;
+
+    color: var(--text-primary);
+    font-size: 42px;
+}
+
+.education-header p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.education-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Individual education entry */
+.education-card {
+    display: flex;
+    gap: 30px;
+
+    margin-bottom: 30px;
+    padding: 30px;
+
+    background-color: var(--bg-card);
+    color: var(--text-card);
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.education-year {
+    min-width: 100px;
+
+    color: var(--accent);
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Dark headings are used because education cards are white */
+.education-content h2 {
+    margin: 0 0 5px;
+
+    color: var(--text-dark);
+    font-size: 24px;
+}
+
+.education-content h3 {
+    margin: 0 0 15px;
+
+    color: var(--text-muted);
+    font-size: 17px;
+}
+
+.education-content p {
+    color: var(--text-card);
+    line-height: 1.6;
+}
+
+/* Skills learned during each program */
+.education-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: 20px;
+}
+
+.education-skills span {
+    padding: 6px 10px;
+
+    background-color: var(--tag-bg);
+    color: var(--text-dark);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   8. SERVICES PAGE
+   Displays technical services using consistent white cards
+   with high-contrast text.
+   ========================================================= */
+
+.services-page {
+    min-height: 100vh;
+    padding: 60px 10%;
+}
+
+.services-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+.services-header h1 {
+    margin: 10px 0;
+
+    color: var(--text-primary);
+    font-size: 42px;
+}
+
+.services-header p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.services-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Individual service card */
+.service-card {
+    padding: 35px 25px;
+
+    background-color: var(--bg-card);
+    color: var(--text-card);
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Icon displayed at the top of each service card */
+.service-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+    background-color: var(--accent);
+    color: white;
+
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.service-card h2 {
+    margin-bottom: 15px;
+
+    color: var(--text-dark);
+    font-size: 24px;
+}
+
+.service-card p {
+    color: var(--text-card);
+    line-height: 1.6;
+}
+
+/* Technologies related to each service */
+.service-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: 20px;
+}
+
+.service-skills span {
+    padding: 6px 10px;
+
+    background-color: var(--tag-bg);
+    color: var(--text-dark);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   9. CONTACT PAGE
+   Contains the contact information panel and interactive
+   contact form.
+   ========================================================= */
+
+.contact-page {
+    min-height: 100vh;
+    padding: 60px 10%;
+}
+
+.contact-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+.contact-header h1 {
+    margin: 10px 0;
+
+    color: var(--text-primary);
+    font-size: 42px;
+}
+
+.contact-header p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+
+    align-items: stretch;
+}
+
+
+/* Contact information displayed beside the form */
+.contact-info {
+    padding: 35px;
+
+    background-color: var(--bg-secondary);
+    color: white;
+
+    border-radius: 10px;
+
+    text-align: left;
+}
+
+.contact-info h2,
+.contact-info h3 {
+    color: var(--text-primary);
+}
+
+.contact-info h2 {
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    margin-bottom: 5px;
+}
+
+.contact-info p {
+    color: var(--text-secondary);
+}
+
+.contact-detail {
+    margin-top: 25px;
+}
+
+
+/* Main contact form */
+.contact-form {
+    padding: 35px;
+
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+
+    border-radius: 10px;
+
+    text-align: left;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Displays first and last name fields beside each other */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+
+    color: #374151;
+
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+
+    background-color: white;
+    color: var(--text-dark);
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Highlights the field currently selected by the user */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--accent);
+
+    box-shadow: 0 0 0 3px rgba(79, 107, 234, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Contact form submit button */
+.submit-button {
+    padding: 12px 24px;
+
+    background-color: var(--accent);
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.submit-button:hover {
+    background-color: var(--accent-hover);
+}
+
+
+/* =========================================================
+   10. RESPONSIVE DESIGN
+   Adjusts the layout for tablets and mobile devices so the
+   portfolio remains readable on smaller screens.
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    /* Display project and service cards in one column */
+    .projects-container,
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Reduce large page padding on tablets */
+    .projects-page,
+    .education-page,
+    .services-page,
+    .contact-page {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    /* Stack the profile image above the About text */
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-image {
+        width: 250px;
+        height: 300px;
+    }
+
+    /* Stack contact information and form */
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Stack first and last name fields */
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    /* Stack education year above the education details */
+    .education-card {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Make the navigation bar easier to use on small screens */
+    .navbar-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    /* Stack Home page buttons */
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .primary-button,
+    .secondary-button {
+        width: 220px;
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    /* Reduce spacing and heading sizes on phones */
+    .hero,
+    .about-page,
+    .projects-page,
+    .education-page,
+    .services-page,
+    .contact-page {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .about-content h1,
+    .projects-header h1,
+    .education-header h1,
+    .services-header h1,
+    .contact-header h1 {
+        font-size: 34px;
+    }
+
+    .project-content,
+    .education-card,
+    .service-card,
+    .contact-info,
+    .contact-form {
+        padding: 25px 20px;
+    }
+}
+
+
+/* Sign Up and Sign In buttons */
+a.nav-signup,
+a.nav-signin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+/* Sign Up - Outlined button */
+a.nav-signup {
+  background-color: transparent;
+  color: #9298ff;
+  border: 2px solid #6269db;
+}
+
+/* Sign Up hover effect */
+a.nav-signup:hover {
+  background-color: #6269db;
+  color: #ffffff;
+}
+
+/* Sign In - Solid button */
+a.nav-signin {
+  background-color: #6269db;
+  color: #ffffff;
+  border: 2px solid #6269db;
+}
+
+/* Sign In hover effect */
+a.nav-signin:hover {
+  background-color: #5058c9;
+  border-color: #5058c9;
+  color: #ffffff;
+}
+
+/* Assignment 3 — authentication and management, matching portfolio theme */
+.navbar-container { gap: 20px; }
+.navbar .logo { flex-shrink: 0; }
+.nav-links { flex-wrap: wrap; justify-content: flex-end; gap: 16px; }
+.nav-user { display: flex; flex-direction: column; line-height: 1.4; }
+.nav-username { color: var(--text-primary); font-size: 14px; font-weight: 600; }
+.nav-role { color: #a5aaff; font-size: 12px; }
+.nav-signout { padding: 9px 16px; border: 2px solid #f87171; border-radius: 6px; background: transparent; color: #f87171; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.nav-signout:hover { background: #b91c1c; border-color: #b91c1c; color: white; }
+.manager-page { width: min(1200px, 92%); margin: 0 auto; padding: 48px 0 80px; color: var(--text-primary); }
+.manager-page h1 { font-size: clamp(28px, 4vw, 42px); margin: 8px 0; }
+.manager-subtitle { color: var(--text-secondary); margin: 0 0 24px; }
+.manager-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+.manager-tabs button { border: 1px solid #59637a; border-radius: 7px; background: var(--bg-secondary); color: var(--text-primary); padding: 10px 20px; cursor: pointer; font: inherit; }
+.manager-tabs button.active { background: #6269db; border-color: #6269db; color: white; }
+.manager-grid { display: grid; grid-template-columns: minmax(250px, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.manager-panel { background: var(--bg-card); color: var(--text-dark); padding: 24px; border-radius: 12px; min-width: 0; }
+.manager-panel h2 { margin: 0 0 16px; font-size: 21px; }
+.manager-hint { font-size: 13px; margin-bottom: 16px; color: var(--text-card); }
+.manager-form { display: grid; gap: 14px; }
+.manager-form label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+.manager-form input, .manager-form textarea, .manager-form select { width: 100%; min-width: 0; box-sizing: border-box; border: 1px solid #b9c2d0; border-radius: 6px; padding: 10px; background: white; color: #111827; font: inherit; font-weight: 400; }
+.manager-form textarea { resize: vertical; }
+.manager-form :is(input,textarea,select):focus { outline: 2px solid #6269db; outline-offset: 1px; }
+.manager-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.manager-actions button, .manager-heading button { padding: 8px 12px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; }
+.manager-primary { background: #4f56c9; color: white; border: 1px solid #4f56c9; }
+.manager-secondary { background: white; color: #3948a3; border: 1px solid #aab1d1; }
+.manager-delete { background: white; color: #b91c1c; border: 1px solid #e2a4a4; }
+.manager-page button:disabled { opacity: .5; cursor: not-allowed; }
+.manager-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.manager-table-wrap { overflow-x: auto; }
+.manager-table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+.manager-table th { background: #eef0f6; font-weight: 600; }
+.manager-table th, .manager-table td { padding: 12px 9px; border-bottom: 1px solid #dce0e8; vertical-align: top; overflow-wrap: anywhere; max-width: 260px; }
+.manager-table .manager-actions { min-width: 65px; }
+.record-error, .record-success { padding: 10px 12px; border-radius: 6px; margin: 10px 0; overflow-wrap: anywhere; }
+.record-error { background: #fee2e2; color: #991b1b; }
+.record-success { background: #dcfce7; color: #166534; }
+.record-notice { padding: 24px; color: var(--text-secondary); text-align: center; width: 100%; }
+.record-notice.error { color: #fca5a5; }
+.account-panel { margin-top: 20px; }
+.account-panel p { margin: 8px 0; overflow-wrap: anywhere; }
+.account-contact { border-top: 1px solid #d1d5db; padding: 12px 0; }
+.projects-header .primary-button, .education-header .primary-button { display: inline-block; margin-top: 20px; }
+@media (max-width: 820px) { .manager-grid { grid-template-columns: 1fr; } .nav-links { gap: 12px; } }
+@media (max-width: 700px) { .nav-links { justify-content: center; } .manager-panel { padding: 16px; } }
+
+
+.project-placeholder {
+  width: 100%;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg, #6269db, #222735
+  );
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+/* Fix Contact page text contrast */
+.contact-form {
+    background-color: #ffffff;
+    color: #1f2937;
+}
+
+.contact-form h1,
+.contact-form h2,
+.contact-form h3 {
+    color: #111827;
+}
+
+.contact-form p {
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+.contact-form a {
+    color: #4f46c4;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-form a:hover {
+    color: #3730a3;
+    text-decoration: underline;
+}
+
+.contact-form label {
+    color: #111827;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background-color: #ffffff;
+    color: #111827;
+}
+
+.contact-form .record-error {
+    color: #b91c1c;
+}
+
+.contact-form .record-success {
+    color: #166534;
+}

@@ -1,0 +1,101 @@
+
+.signin-container {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.signin-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  background-color: #ffffff;
+  color: #222222;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.signin-card h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 30px;
+  color: #222222;
+}
+
+.signin-card p {
+  text-align: center;
+  color: #666666;
+  margin-bottom: 25px;
+}
+
+.signin-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.signin-card label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.signin-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+.signin-card input:focus {
+  outline: none;
+  border-color: #333333;
+}
+
+.signin-card button {
+  padding: 13px;
+  background-color: #222222;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signin-card button:hover {
+  background-color: #444444;
+}
+
+.signin-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.signin-error {
+  background-color: #fde8e8;
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.signin-card .signin-footer {
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.signin-footer a {
+  color: #222222;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signin-footer a:hover {
+  text-decoration: underline;
+}
