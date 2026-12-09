@@ -16,9 +16,7 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
-      - uses: cypress-io/github-action@v6
-        with:
-          name: Start portfolio and run Cypress
+      - name: Start portfolio and run Cypress
         env:
           CYPRESS_BASE_URL: http://127.0.0.1:4173
         run: |
