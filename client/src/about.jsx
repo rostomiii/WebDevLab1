@@ -6,7 +6,9 @@ export default function About() {
                 {/* Profile image placeholder */}
                 <div className="profile-image">
                     <img
-                        src="/images/profile.png"
+                        src="/images/profile.webp"
+                        width={1086}
+                        height={1448}
                         alt="Rostom Lamadrid III"
                     />
                 </div>
