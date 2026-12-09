@@ -37,6 +37,11 @@ export default function Home() {
                     software engineer and use technology to create practical,
                     efficient, and meaningful solutions.
                 </p>
+                <p>
+                    My aviation studies taught me to check my assumptions and work
+                    through problems step by step. I bring that same approach to
+                    testing the software I build.
+                </p>
             </section>
         </main>
     );

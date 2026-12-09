@@ -31,3 +31,6 @@ dist/
 
 # Logs
 *.log
+# Cypress run artifacts
+client/cypress/screenshots/
+client/cypress/videos/
